@@ -1,7 +1,7 @@
 # C++ Multiclient TCP Chat
 
 ## Overview
-Brief description.
+simple local multichat system
 
 ## Features
 - TCP client/server communication
